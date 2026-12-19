@@ -65,7 +65,7 @@ This grant does not permit use of the Software for a Commercial Purpose.
 
 ## 4. Prohibited Uses
 
-Except for written permission granted by Infinity-Flux, you may not:
+Except with prior written permission from Infinity-Flux, you may not:
 
 - sell, sublicense, license, rent, lease, or charge for the Software;
 - use the Software to earn money or generate revenue;
@@ -170,7 +170,7 @@ You must be able to demonstrate compliance with this License upon request.
 Infinity-Flux may request reasonable information concerning a purported
 commercial use or distribution.
 
-Failure to respond or provide inaccurate information does not create a
+Failure to respond, or provide inaccurate information does not create a
 right to commercial or additional use.
 
 ## 11. Intellectual Property Infringement
@@ -188,7 +188,7 @@ This License and all rights granted under it terminate automatically if you:
 - violate any term of this License;
 - use or distribute the Software for a Commercial Purpose;
 - remove required notices or license terms;
-- sublicense or relicence the Software contrary to this License;
+- sublicense or relicense the Software contrary to this License;
 - redistribute a Fork under different terms; or
 - initiate unauthorized patent or copyright litigation concerning the
   Software.
@@ -266,11 +266,11 @@ by those copies, unless Infinity-Flux separately approves another arrangement.
 
 ## 19. Governing Law and Disputes
 
-This License is governed by the laws of [GOVERNING JURISDICTION], without
-regarding conflict-of-law rules.
+This License is governed by the laws of India, without
+regard to conflict-of-law rules.
 
 Disputes must first be submitted to good-faith negotiation. If not resolved,
-they may be brought only in the courts of [GOVERNING JURISDICTION], to the
+they may be brought only in the competent courts of Bihar (India), to the
 extent permitted by law.
 
 ## 20. Permissions and Contact
@@ -279,10 +279,10 @@ Any permission, exception, commercial license, sublicensing agreement,
 contribution assignment, or trademark license must be in writing and
 signed or expressly approved by Infinity-Flux.
 
-Requests: [CONTACT DETAILS]
+Requests: anantkumarsonu002@proton.me
 
 ## 21. Acceptance
 
-Using, copying, downloading, installing, fork­ing, modifying, redistributing,
+Using, copying, downloading, installing, forking, modifying, redistributing,
 or otherwise exercising control over the Software constitutes acceptance
 of this License.
