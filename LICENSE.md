@@ -1,190 +1,288 @@
-                                 Apache License
-                           Version 2.0, January 2004
-                        http://www.apache.org/licenses/
+# Infinity-Flux Custom Source-Available License
+Copyright (c) 2026 Infinity-Flux. All rights reserved.
 
-   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+## 1. Definitions
 
-   1. Definitions.
+“Software” means this project, including its source code, object code,
+documentation, assets, configuration, designs, and any updates provided
+by Infinity-Flux.
 
-      "License" shall mean the terms and conditions for use, reproduction,
-      and distribution as defined by Sections 1 through 9 of this document.
+“Derivative Work” means any work that is based on, incorporates, modifies,
+adapts, translates, ports, substantially resembles, or is otherwise derived
+from the Software.
 
-      "Licensor" shall mean the copyright owner or entity authorized by
-      the copyright owner that is granting the License.
+“Commercial Purpose” means any use intended for, directed toward, or
+resulting in, directly or indirectly:
 
-      "Legal Entity" shall mean the union of the acting entity and all
-      other entities that control, are controlled by, or are under common
-      control with that entity. For the purposes of this definition,
-      "control" means (i) the power, direct or indirect, to cause the
-      direction or management of such entity, whether by contract or
-      otherwise, or (ii) ownership of fifty percent (50%) or more of the
-      outstanding shares, or (iii) beneficial ownership of such entity.
+- financial gain or monetary compensation;
+- sale, licensing, rental, or distribution for a fee;
+- use in a commercial product or service;
+- use by a business or organization for its internal or external operations;
+- paid access, paid support, paid hosting, paid installation, or paid
+  consulting;
+- advertising revenue, sponsorship, donations, subscriptions, crowdfunding,
+  or lead generation;
+- use in a platform or service that is offered to customers or the public;
+- use to generate output, content, or services sold or provided for
+  consideration; or
+- use by an employee or contractor on behalf of a commercial entity.
 
-      "You" (or "Your") shall mean an individual or Legal Entity
-      exercising permissions granted by this License.
+“Non-Commercial Purpose” means use exclusively for personal, private,
+educational, or academic purposes, with no Commercial Purpose.
 
-      "Source" form shall mean the preferred form for making modifications,
-      including but not limited to software source code, documentation
-      source, and configuration files.
+“Fork” means any copy, branch, repository copy, mirror, redistribution,
+or other reproduction of the Software.
 
-      "Object" form shall mean any form resulting from mechanical
-      transformation or translation of a Source form, including but
-      not limited to compiled object code, generated documentation,
-      and conversions to other media types.
+## 2. Copyright Reservation
 
-      "Work" shall mean the work of authorship, whether in Source or
-      Object form, made available under the License, as indicated by a
-      copyright notice that is included in or attached to the work
-      (an example is provided in the Appendix below).
+The Software is copyrighted. Infinity-Flux exclusively owns the copyright
+in the Software and in any modifications officially distributed by
+Infinity-Flux, subject to any valid third-party rights incorporated into
+the Software.
 
-      "Derivative Works" shall mean any work, whether in Source or Object
-      form, that is based on (or derived from) the Work and for which the
-      editorial revisions, annotations, elaborations, or other modifications
-      represent, as a whole, an original work of authorship. For the purposes
-      of this License, Derivative Works shall not include works that remain
-      separable from, or merely link (or bind by name) to the interfaces of,
-      the Work and Derivative Works thereof.
+No ownership rights are transferred by this License. All rights not
+expressly granted are reserved by Infinity-Flux.
 
-      "Contribution" shall mean any work of authorship, including
-      the original version of the Work and any modifications or additions
-      to that Work or Derivative Works thereof, that is intentionally
-      submitted to Licensor for inclusion in the Work by the copyright owner
-      or by an individual or Legal Entity authorized to submit on behalf of
-      the copyright owner. For the purposes of this definition, "submitted"
-      means any form of electronic, verbal, or written communication sent
-      to the Licensor or its representatives, including but not limited to
-      communication on electronic mailing lists, source code control systems,
-      and issue tracking systems that are managed by, or on behalf of, the
-      Licensor for the purpose of discussing and improving the Work, but
-      excluding communication that is conspicuously marked or otherwise
-      designated in writing by the copyright owner as "Not a Contribution."
+Forking or copying the Software does not transfer, diminish, or change
+Infinity-Flux’s ownership of the Software or grant any ownership interest
+to the recipient.
 
-      "Contributor" shall mean Licensor and any individual or Legal Entity
-      on behalf of whom a Contribution has been received by Licensor and
-      subsequently incorporated within the Work.
+## 3. Limited Non-Commercial Grant
 
-   2. Grant of Copyright License. Subject to the terms and conditions of
-      this License, each Contributor hereby grants to You a perpetual,
-      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
-      copyright license to reproduce, prepare Derivative Works of,
-      publicly display, publicly perform, sublicense, and distribute the
-      Work and such Derivative Works in Source or Object form.
+Subject to all terms of this License, Infinity-Flux grants you a limited,
+personal, revocable, non-exclusive, non-transferable, and worldwide right
+to:
 
-   3. Grant of Patent License. Subject to the terms and conditions of
-      this License, each Contributor hereby grants to You a perpetual,
-      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
-      (except as stated in this section) patent license to make, have made,
-      use, offer to sell, sell, import, and otherwise transfer the Work,
-      where such license applies only to those patent claims licensable
-      by such Contributor that are necessarily infringed by their
-      Contribution(s) alone or by combination of their Contribution(s)
-      with the Work to which such Contribution(s) was submitted. If You
-      institute patent litigation against any entity (including a
-      cross-claim or counterclaim in a lawsuit) alleging that the Work
-      or a Contribution incorporated within the Work constitutes direct
-      or contributory patent infringement, then any patent licenses
-      granted to You under this License for that Work shall terminate
-      as of the date such litigation is filed.
+- view, download, and use the Software for a Non-Commercial Purpose;
+- make a Fork solely for a Non-Commercial Purpose;
+- modify the Software and create Derivative Works solely for a
+  Non-Commercial Purpose;
+- run an unmodified or modified copy privately or non-commercially;
+- copy, redistribute, or publish a Fork only when the requirements of
+  Section 5 are fully satisfied.
 
-   4. Redistribution. You may reproduce and distribute copies of the
-      Work or Derivative Works thereof in any medium, with or without
-      modifications, and in Source or Object form, provided that You
-      meet the following conditions:
+This grant does not permit use of the Software for a Commercial Purpose.
 
-      (a) You must give any other recipients of the Work or
-          Derivative Works a copy of this License; and
+## 4. Prohibited Uses
 
-      (b) You must cause any modified files to carry prominent notices
-          stating that You changed the files; and
+Except for written permission granted by Infinity-Flux, you may not:
 
-      (c) You must retain, in the Source form of any Derivative Works
-          that You distribute, all copyright, patent, trademark, and
-          attribution notices from the Source form of the Work,
-          excluding those notices that do not pertain to any part of
-          the Derivative Works; and
+- sell, sublicense, license, rent, lease, or charge for the Software;
+- use the Software to earn money or generate revenue;
+- include the Software or a Derivative Work in a paid product or service;
+- operate the Software as a hosted, network, SaaS, or cloud service, whether
+  free or paid, unless that use is expressly approved in writing;
+- use the Software in advertising, commercial training, commercial
+  research, or commercial consulting;
+- accept donations, sponsorships, subscriptions, crowdfunding, or
+  advertising revenue specifically from distribution or use of a Fork;
+- distribute a Fork or Derivative Work under a license that permits
+  Commercial Purpose;
+- remove or obscure this License, the copyright notice, attribution,
+  ownership notices, or trademark notices;
+- represent yourself or a Derivative Work as being created, endorsed,
+  approved, or maintained by Infinity-Flux;
+- circumvent, disable, evade, or reverse-engineer technical, contractual,
+  or licensing controls;
+- transfer, assign, or sublicense the rights granted by this License;
+- claim authorship or ownership of the Software or any part of it;
+- use Infinity-Flux trademarks or branding except with prior written
+  permission; or
+- use the Software outside the scope of this License.
 
-      (d) If the Work includes a "NOTICE" text file as part of its
-          distribution, then any Derivative Works that You distribute must
-          include a readable copy of the attribution notices contained
-          within such NOTICE file, excluding those notices that do not
-          pertain to any part of the Derivative Works, in at least one
-          of the following places: within a NOTICE text file distributed
-          as part of the Derivative Works; within the Source form or
-          documentation, if provided along with the Derivative Works; or,
-          within a display generated by the Derivative Works, if and
-          wherever such third-party notices normally appear. The contents
-          of the NOTICE file are for informational purposes only and
-          do not modify the License. You may add Your own attribution
-          notices within Derivative Works that You distribute, alongside
-          or as an addendum to the NOTICE text from the Work, provided
-          that such additional attribution notices cannot be construed
-          as modifying the License.
+Private use does not become Commercial Purpose solely because another person
+is given incidental access, provided that no fee or commercial benefit is
+received and the Software is not provided as a commercial service.
 
-      You may add Your own copyright statement to Your modifications and
-      may provide additional or different license terms and conditions
-      for use, reproduction, or distribution of Your modifications, or
-      for any such Derivative Works as a whole, provided Your use,
-      reproduction, and distribution of the Work otherwise complies with
-      the conditions stated in this License.
+## 5. Fork and Redistribution Requirements
 
-   5. Submission of Contributions. Unless You explicitly state otherwise,
-      any Contribution intentionally submitted for inclusion in the Work
-      by You to the Licensor shall be under the terms and conditions of
-      this License, without any additional terms or conditions.
-      Notwithstanding the above, nothing herein shall supersede or modify
-      the terms of any separate license agreement you may have executed
-      with Licensor regarding such Contributions.
+Every Fork or Distribution of the Software must:
 
-   6. Trademarks. This License does not grant permission to use the trade
-      names, trademarks, service marks, or product names of the Licensor,
-      except as required for reasonable and customary use in describing the
-      origin of the Work and reproducing the content of the NOTICE file.
+- include an exact unmodified copy of this License;
+- retain all copyright, attribution, ownership, and legal notices;
+- clearly identify all modifications;
+- remain subject to this License;
+- remain available as source code to all recipients;
+- not impose additional restrictions that conflict with this License;
+- state that the Fork or Derivative Work is not the official
+  Infinity-Flux project; and
+- preserve the rights and notices of third-party components.
 
-   7. Disclaimer of Warranty. Unless required by applicable law or
-      agreed to in writing, Licensor provides the Work (and each
-      Contributor provides its Contributions) on an "AS IS" BASIS,
-      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
-      implied, including, without limitation, any warranties or conditions
-      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
-      PARTICULAR PURPOSE. You are solely responsible for determining the
-      appropriateness of using or redistributing the Work and assume any
-      risks associated with Your exercise of permissions under this License.
+A Fork or Derivative Work may not be relicensed under an open-source,
+proprietary, commercial, permissive, or different source-available license.
 
-   8. Limitation of Liability. In no event and under no legal theory,
-      whether in tort (including negligence), contract, or otherwise,
-      unless required by applicable law (such as deliberate and grossly
-      negligent acts) or agreed to in writing, shall any Contributor be
-      liable to You for damages, including any direct, indirect, special,
-      incidental, or consequential damages of any character arising as a
-      result of this License or out of the use or inability to use the
-      Work (including but not limited to damages for loss of goodwill,
-      work stoppage, computer failure or malfunction, or any and all
-      other commercial damages or losses), even if such Contributor
-      has been advised of the possibility of such damages.
+A recipient receiving a modified copy also receives only the limited rights
+described in this License. The recipient does not gain rights in
+modifications created by another person.
 
-   9. Accepting Warranty or Additional Liability. While redistributing
-      the Work or Derivative Works thereof, You may choose to offer,
-      and charge a fee for, acceptance of support, warranty, indemnity,
-      or other liability obligations and/or rights consistent with this
-      License. However, in accepting such obligations, You may act only
-      on Your own behalf and on Your sole responsibility, not on behalf
-      of any other Contributor, and only if You agree to indemnify,
-      defend, and hold each Contributor harmless for any liability
-      incurred by, or claims asserted against, such Contributor by reason
-      of your accepting any such warranty or additional liability.
+## 6. Source Code Availability
 
-   END OF TERMS AND CONDITIONS
+A Fork distributed publicly must include the complete corresponding source
+code of the Fork and every Derivative Work, in a form suitable for
+inspection and modification.
 
-   Copyright 2026 Infinity-Flux
+The source code must remain publicly available for as long as the Fork is
+distributed. Any offer to download source code may not require payment,
+registration, or access to an additional commercial service.
 
-   Licensed under the Apache License, Version 2.0 (the "License");
-   you may not use this file except in compliance with the License.
-   You may obtain a copy of the License at
+This requirement applies to source code, scripts, assets, build processes,
+and configuration necessary to reproduce or modify the distributed Fork.
+It does not require disclosure of unrelated private infrastructure or
+systems that are not included in or derived from the Software.
 
-       http://www.apache.org/licenses/LICENSE-2.0
+## 7. Contributions
 
-   Unless required by applicable law or agreed to in writing, software
-   distributed under the License is distributed on an "AS IS" BASIS,
-   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-   See the License for the specific language governing permissions and
-   limitations under the License.
+Unless a written agreement states otherwise:
+
+- Contributions are made on a voluntary basis;
+- by submitting a Contribution, the contributor confirms that they have the
+  legal right to submit it;
+- the contributor grants Infinity-Flux a perpetual, worldwide,
+  irrevocable, royalty-free right to use, copy, modify, reproduce,
+  distribute, sublicense, relicense, commercialize, or otherwise exploit
+  the Contribution; and
+- the contributor does not receive ownership of the Software or a right to
+  use it commercially.
+
+No contribution agreement is intended to transfer copyright unless
+Infinity-Flux and the contributor sign a separate written copyright
+assignment.
+
+## 8. Patents
+
+The limited grant in Section 3 does not grant a patent license. Any patent
+rights remain with their respective owners.
+
+You may not initiate or participate in patent claims alleging that the
+Software, an official distribution, or an approved use infringes a patent
+except to the extent permitted by applicable law.
+
+## 9. Trademark and Branding
+
+No trademark or branding rights are granted. “Infinity-Flux” and all
+associated names, logos, trade names, domains, and branding may not be
+used to market or identify a Fork or Derivative Work without written
+permission.
+
+## 10. Monitoring and Compliance
+
+You must be able to demonstrate compliance with this License upon request.
+Infinity-Flux may request reasonable information concerning a purported
+commercial use or distribution.
+
+Failure to respond or provide inaccurate information does not create a
+right to commercial or additional use.
+
+## 11. Intellectual Property Infringement
+
+Infinity-Flux may use and enforce this License, its copyright, its
+trademarks, and any separate agreements to protect the Software.
+
+No person may claim that a Fork or Derivative Work is an official
+Infinity-Flux product unless authorized in writing.
+
+## 12. Termination
+
+This License and all rights granted under it terminate automatically if you:
+
+- violate any term of this License;
+- use or distribute the Software for a Commercial Purpose;
+- remove required notices or license terms;
+- sublicense or relicence the Software contrary to this License;
+- redistribute a Fork under different terms; or
+- initiate unauthorized patent or copyright litigation concerning the
+  Software.
+
+Upon termination, you must immediately cease all use and distribution and
+destroy or remove all copies, Forks, Derivative Works, and stored copies
+within your possession or control, except that continued possession of a
+backup for legal or archival purposes does not constitute use or
+distribution.
+
+A later written reinstatement or permission from Infinity-Flux may restore
+the rights. Reinstatement is not automatic, even if the violation is later
+remedied.
+
+## 13. Warranty Disclaimer
+
+THE SOFTWARE IS PROVIDED “AS IS,” WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING WITHOUT LIMITATION WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, AND ACCURACY.
+
+You use and distribute the Software at your own risk.
+
+## 14. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL INFINITY-FLUX,
+ITS OFFICERS, MEMBERS, CONTRIBUTORS, OR AFFILIATES BE LIABLE FOR ANY DIRECT,
+INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, PUNITIVE, CONSEQUENTIAL, OR
+OTHER DAMAGES ARISING FROM THE SOFTWARE OR THIS LICENSE, INCLUDING LOSS OF
+DATA, PROFITS, REVENUE, GOODWILL, OR BUSINESS INTERRUPTION, EVEN IF ADVISED
+OF THE POSSIBILITY OF SUCH DAMAGES.
+
+This limitation applies regardless of whether liability arises in contract,
+tort, negligence, strict liability, or otherwise.
+
+## 15. Indemnity
+
+To the extent permitted by law, if you distribute or commercialize the
+Software or a Derivative Work without permission, you agree to indemnify
+and hold harmless Infinity-Flux and its contributors from claims, damages,
+liabilities, losses, and reasonable legal expenses arising from:
+
+- your violation of this License;
+- your distribution or use;
+- representations or warranties you provide; or
+- your Commercial Purpose.
+
+This section does not apply to an official distribution or approved use.
+
+## 16. Severability
+
+If a court finds any provision unenforceable, it shall be modified only as
+necessary to make it enforceable while preserving the original intent.
+The remaining provisions remain in effect.
+
+## 17. Entire Agreement
+
+This License is the complete agreement governing the Software unless
+Infinity-Flux and you have signed a separate written agreement.
+
+Any separate agreement may grant broader or different rights. A license
+from GitHub, a hosting provider, or a third-party platform does not alter
+or expand the rights granted here.
+
+## 18. Changes to This License
+
+Infinity-Flux may publish revised versions of this License.
+
+A revised License applies only to copies of the Software released after
+the revised License is published unless a copy explicitly refers to an
+earlier version or Infinity-Flux grants written permission to another
+version.
+
+Existing copies remain governed by the License included with or identified
+by those copies, unless Infinity-Flux separately approves another arrangement.
+
+## 19. Governing Law and Disputes
+
+This License is governed by the laws of [GOVERNING JURISDICTION], without
+regarding conflict-of-law rules.
+
+Disputes must first be submitted to good-faith negotiation. If not resolved,
+they may be brought only in the courts of [GOVERNING JURISDICTION], to the
+extent permitted by law.
+
+## 20. Permissions and Contact
+
+Any permission, exception, commercial license, sublicensing agreement,
+contribution assignment, or trademark license must be in writing and
+signed or expressly approved by Infinity-Flux.
+
+Requests: [CONTACT DETAILS]
+
+## 21. Acceptance
+
+Using, copying, downloading, installing, fork­ing, modifying, redistributing,
+or otherwise exercising control over the Software constitutes acceptance
+of this License.
