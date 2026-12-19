@@ -279,7 +279,7 @@ Any permission, exception, commercial license, sublicensing agreement,
 contribution assignment, or trademark license must be in writing and
 signed or expressly approved by Infinity-Flux.
 
-Requests: [Contact Us](anantkumarsonu002+github@proton.me)
+Requests: [Contact Us](anantkumarsonu002@proton.me)
 
 ## 21. Acceptance
 
